@@ -31,10 +31,45 @@ CURATED = {
  "JaiminBrahmbhatt/muse-custom-connectors": ("连接器", "可安装的 Muse 自定义连接器配方合集，想给 Muse 接新服务可参考现成写法。"),
  "ysenman/feishu-muse-bridge": ("桥接与客户端", "把飞书机器人接入 Muse：在飞书里读 PDF 和图片、建任务和提醒，适合办公场景。"),
  "lawrencewzen/wx-bot": ("桥接与客户端", "把微信接入 AI 智能体的项目，支持 Muse 等多种智能体，在微信里对话办事。"),
+ "meta/muse-gadget-sdk": ("官方资源", "Meta 官方开源的 Muse 小工具 SDK，用来给 Muse 做硬件小配件和外设扩展。"),
+ "Anil-matcha/suparagent": ("桥接与客户端", "开源自托管的个人智能体，定位对标 Meta Muse 等产品，可自己部署、自己掌控数据。"),
+ "agentlas-ai/Agentlas-OS": ("桥接与客户端", "受 Meta Muse 等启发的开源智能体操作系统，把记忆、技能和多智能体协作做成一整套。"),
+ "rome-os/rome": ("桥接与客户端", "面向递归智能体的开源系统，强调越用越强的复利式记忆与技能沉淀。"),
+ "ZiChuanLan/Resource-radar": ("技能", "资讯资源聚合雷达：上百个源定时采集、AI 二审过滤、Telegram 推送，适配 Muse 等个人助手。"),
+ "czg86389-hub/muse2api": ("桥接与客户端", "把 muse.ai 封装成 OpenAI 兼容接口的项目，支持多账号池轮转，让其他工具以 API 方式调用 Muse。注意此类逆向封装有账号与条款风险，只做了解。"),
+ "jaxxchen003/muse-use-cases": ("资源导航", "Muse 真实玩法合集，收录 X 上用户分享的高价值案例，优先有数字、可复制的用法。"),
+ "homieyangg/muse-auto-approve": ("运维工具", "Chrome 扩展，自动点 muse.ai 的审批卡片。方便但会绕过人工确认，安全上要慎用，只做了解。"),
+ "yincongcyincong/MuseBot": ("桥接与客户端", "把智能体接入 Telegram、Discord、飞书、钉钉、企业微信、QQ、微信等多平台的机器人框架。"),
+ "ssesweb/local-mcp": ("连接器", "免费开源的本地 MCP 服务器，让 Muse 等智能体控制你的 Windows 或 Mac 电脑。"),
+ "deepnovacore/NovaPersonalAgent": ("桥接与客户端", "Muse 风格的个人智能体，可跑在手机和电脑上，主打隐私优先。"),
+ "personalagentproxy/proxy": ("连接器", "开源自托管的个人智能体接入层，把你的智能体连接到各种外部服务。"),
+ "Apolotary/controlanything": ("连接器", "在 WebXR 里指向一台设备，让 Meta Muse 写连接器生成空间控制界面，偏实验性。"),
+ "shehryarsaroya/agenttransfer": ("连接器", "给智能体之间传文件的共享盘，任何智能体都能收发，适合多智能体协作。"),
+ "JohnWangggg/magpie-muse-web": ("桥接与客户端", "muse.ai 的浏览器插件，支持多账号登录使用 Muse Spark 模型。"),
+ "pgquiles/opencode-muse": ("桥接与客户端", "给 OpenCode 用的 Muse Code 订阅插件，在 OpenCode 里用 Muse 的编程能力。"),
+ "zhenbai123/GPT-code-video-skills": ("技能", "代码生成视频技能包，Muse 等多种智能体可用，含视频逆向取证、提示词反推与六语言切换。"),
+ "hashgraph-online/hol-guard": ("运维工具", "开源智能体安全防护，给 AI 智能体做杀毒式检查，并号称能省下可观的 token 开销。"),
+ "unbrowse-ai/unbrowse": ("连接器", "给智能体直连互联网的工具，可搜索、读取并操作 X、Reddit 等站点。"),
+ "microsoft/SkillOpt": ("技能运行时", "微软开源的技能优化器，用文本空间优化训练可复用的自然语言技能，让冻结模型也能越用越强。"),
+ "bergside/awesome-design-skills": ("技能目录", "67 个设计类 SKILL.md 技能文件合集，给智能体工具做设计时可直接参考。"),
+ "WenyuChiou/ai-research-skills": ("技能目录", "通用 SKILL.md 科研技能目录：文献综述、研究设计、学术写作等研究工作流。"),
+ "mxyhi/ok-skills": ("技能目录", "精选 AI 编程智能体技能与 AGENTS.md  playbook 合集，兼容多种智能体工具。"),
+ "futantan/agent-skills.md": ("资源导航", "智能体技能发现站，帮你找到优质的 Agent Skills 项目。"),
+ "router-for-me/CLIProxyAPI": ("桥接与客户端", "把 Muse Code 等多种编程智能体统一封装成 OpenAI/Gemini 兼容接口的代理工具。"),
+ "leepokai/Codync": ("桥接与客户端", "开源的智能体消息中枢，用自己的智能体和订阅，在各聊天平台里指挥 Claude Code、Muse 等干活。"),
+ "qybaihe/botark": ("桥接与客户端", "把 Meta Muse 等多个个人智能体汇到一个原生应用里统一管理。"),
+ "www222fff/muse2api": ("桥接与客户端", "muse.ai 的 OpenAI 兼容异步网关，支持多种驱动方式。逆向封装类项目有账号与条款风险，只做了解。"),
+ "phuryn/grok-build-vscode": ("桥接与客户端", "VS Code 里统一使用 Muse Code 等多种编程智能体的图形界面扩展。"),
+ "aqua5230/usage": ("运维工具", "把 Muse Code 等编程智能体的额度用量常驻显示在屏幕上，方便盯 5 小时与每周限额。"),
+ "tninja/ai-code-interface.el": ("桥接与客户端", "Emacs 统一界面，支持 Muse Code 等多种编程智能体命令行。"),
+ "mibgb65-cloud/OmniMail-APP": ("连接器", "本地优先的桌面邮件与智能体邮箱工作台，原生适配 Meta Muse 等主流邮箱。"),
+ "HarjjotSinghh/helicon": ("桥接与客户端", "Meta Muse Code 命令行的开源桌面应用与 VS Code 扩展，带会话、内联差异查看。"),
+ "Mengv0320/muse-hub": ("桥接与客户端", "开源自托管多智能体工作区：群聊、共享任务板、虚拟机接管。"),
+ "ezcat207/awesome-meta-muse": ("资源导航", "150 多个 Meta Muse 真实使用案例的精选目录，附来源链接。"),
 }
 
-BLOCK = {"WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse"}
-QUERIES = ["muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors"]
+BLOCK = {"asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse"}
+QUERIES = ["muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors", "meta muse", "muse.ai", "muse code", "muse plugin"]
 
 def fetch(q):
     url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode(
@@ -96,7 +131,7 @@ def main():
             items.append(i)
     items.sort(key=lambda x: -x["stars"])
     data = {"generated_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
-            "count": len(items), "items": items[:60]}
+            "count": len(items), "items": items[:120]}
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)

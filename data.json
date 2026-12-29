@@ -1,24 +1,114 @@
 {
- "generated_at": "2026-12-30 00:13",
- "count": 31,
+ "generated_at": "2026-12-30 00:22",
+ "count": 63,
  "items": [
+  {
+   "name": "router-for-me/CLIProxyAPI",
+   "url": "https://github.com/router-for-me/CLIProxyAPI",
+   "category": "桥接与客户端",
+   "desc": "把 Muse Code 等多种编程智能体统一封装成 OpenAI/Gemini 兼容接口的代理工具。",
+   "stars": 61488,
+   "updated": "2026-12-29",
+   "language": "Go"
+  },
+  {
+   "name": "microsoft/SkillOpt",
+   "url": "https://github.com/microsoft/SkillOpt",
+   "category": "技能运行时",
+   "desc": "微软开源的技能优化器，用文本空间优化训练可复用的自然语言技能，让冻结模型也能越用越强。",
+   "stars": 20389,
+   "updated": "2026-12-29",
+   "language": "Python"
+  },
+  {
+   "name": "Anil-matcha/suparagent",
+   "url": "https://github.com/Anil-matcha/suparagent",
+   "category": "桥接与客户端",
+   "desc": "开源自托管的个人智能体，定位对标 Meta Muse 等产品，可自己部署、自己掌控数据。",
+   "stars": 7449,
+   "updated": "2026-12-29",
+   "language": "Python"
+  },
+  {
+   "name": "ZiChuanLan/Resource-radar",
+   "url": "https://github.com/ZiChuanLan/Resource-radar",
+   "category": "技能",
+   "desc": "资讯资源聚合雷达：上百个源定时采集、AI 二审过滤、Telegram 推送，适配 Muse 等个人助手。",
+   "stars": 6554,
+   "updated": "2026-12-29",
+   "language": "TypeScript"
+  },
   {
    "name": "nano-muse/nanoMuse",
    "url": "https://github.com/nano-muse/nanoMuse",
    "category": "桥接与客户端",
    "desc": "开源个人智能体，可跑在自己的各种设备上，带长期记忆与技能系统，是 Muse 形态的开源平替探索。",
-   "stars": 5107,
+   "stars": 5109,
    "updated": "2026-12-29",
    "language": "Kotlin"
+  },
+  {
+   "name": "bergside/awesome-design-skills",
+   "url": "https://github.com/bergside/awesome-design-skills",
+   "category": "技能目录",
+   "desc": "67 个设计类 SKILL.md 技能文件合集，给智能体工具做设计时可直接参考。",
+   "stars": 4225,
+   "updated": "2026-06-28",
+   "language": ""
+  },
+  {
+   "name": "meta/muse-gadget-sdk",
+   "url": "https://github.com/meta/muse-gadget-sdk",
+   "category": "官方资源",
+   "desc": "Meta 官方开源的 Muse 小工具 SDK，用来给 Muse 做硬件小配件和外设扩展。",
+   "stars": 3534,
+   "updated": "2026-12-29",
+   "language": "C"
   },
   {
    "name": "andrew-babo/muse4ai",
    "url": "https://github.com/andrew-babo/muse4ai",
    "category": "桥接与客户端",
    "desc": "开源桌面应用，给 Muse 账号配上长期身份、记忆和技能，还能让 Claude、ChatGPT、Cursor 等其他智能体通过 MCP、REST 或命令行给它派活。",
-   "stars": 2937,
+   "stars": 2938,
    "updated": "2026-12-29",
    "language": "TypeScript"
+  },
+  {
+   "name": "czg86389-hub/muse2api",
+   "url": "https://github.com/czg86389-hub/muse2api",
+   "category": "桥接与客户端",
+   "desc": "把 muse.ai 封装成 OpenAI 兼容接口的项目，支持多账号池轮转，让其他工具以 API 方式调用 Muse。注意此类逆向封装有账号与条款风险，只做了解。",
+   "stars": 2863,
+   "updated": "2026-12-25",
+   "language": "Python"
+  },
+  {
+   "name": "leepokai/Codync",
+   "url": "https://github.com/leepokai/Codync",
+   "category": "桥接与客户端",
+   "desc": "开源的智能体消息中枢，用自己的智能体和订阅，在各聊天平台里指挥 Claude Code、Muse 等干活。",
+   "stars": 2827,
+   "updated": "2026-12-29",
+   "language": "Rust"
+  },
+  {
+   "name": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "category": "技能",
+   "desc": "代码生成视频技能包，Muse 等多种智能体可用，含视频逆向取证、提示词反推与六语言切换。",
+   "stars": 1937,
+   "updated": "2026-12-28",
+   "language": "Python"
+  },
+  {
+   "name": "yincongcyincong/MuseBot",
+   "url": "https://github.com/yincongcyincong/MuseBot",
+   "category": "桥接与客户端",
+   "desc": "把智能体接入 Telegram、Discord、飞书、钉钉、企业微信、QQ、微信等多平台的机器人框架。",
+   "stars": 1935,
+   "updated": "2026-12-29",
+   "language": "Go"
   },
   {
    "name": "jasonbitsmith/muse-skills",
@@ -30,20 +120,47 @@
    "language": ""
   },
   {
+   "name": "agentlas-ai/Agentlas-OS",
+   "url": "https://github.com/agentlas-ai/Agentlas-OS",
+   "category": "桥接与客户端",
+   "desc": "受 Meta Muse 等启发的开源智能体操作系统，把记忆、技能和多智能体协作做成一整套。",
+   "stars": 1420,
+   "updated": "2026-12-07",
+   "language": "Python"
+  },
+  {
    "name": "gfydfhcf/wechat-ilink-muse-bridge",
    "url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
    "category": "桥接与客户端",
    "desc": "微信与 Muse 的桥接项目，让你在微信里也能和 Muse 对话办事，适合习惯微信生态的用户。",
-   "stars": 1289,
+   "stars": 1291,
    "updated": "2026-12-29",
    "language": "Python"
+  },
+  {
+   "name": "hashgraph-online/hol-guard",
+   "url": "https://github.com/hashgraph-online/hol-guard",
+   "category": "运维工具",
+   "desc": "开源智能体安全防护，给 AI 智能体做杀毒式检查，并号称能省下可观的 token 开销。",
+   "stars": 1259,
+   "updated": "2026-12-29",
+   "language": "Rust"
+  },
+  {
+   "name": "rome-os/rome",
+   "url": "https://github.com/rome-os/rome",
+   "category": "桥接与客户端",
+   "desc": "面向递归智能体的开源系统，强调越用越强的复利式记忆与技能沉淀。",
+   "stars": 1207,
+   "updated": "2026-12-29",
+   "language": "TypeScript"
   },
   {
    "name": "aicodedecode/awesome-muse-skills",
    "url": "https://github.com/aicodedecode/awesome-muse-skills",
    "category": "技能目录",
    "desc": "目前最大的 Muse 技能目录，收录三千多个 SKILL.md 技能，覆盖设计、数据、开发等类别。想给 Muse 加新本事，先来这里搜，打开技能文件复制进对话就能用。",
-   "stars": 1105,
+   "stars": 1107,
    "updated": "2026-12-28",
    "language": "Python"
   },
@@ -52,16 +169,25 @@
    "url": "https://github.com/win4r/MuseAI-Skills",
    "category": "技能目录",
    "desc": "muse.ai 技能与运行时的快照，含 68 个技能、工作流指南和连接器清单，想了解 Muse 内部技能长什么样可以看它。",
-   "stars": 1077,
+   "stars": 1078,
    "updated": "2026-12-01",
    "language": "HTML"
+  },
+  {
+   "name": "unbrowse-ai/unbrowse",
+   "url": "https://github.com/unbrowse-ai/unbrowse",
+   "category": "连接器",
+   "desc": "给智能体直连互联网的工具，可搜索、读取并操作 X、Reddit 等站点。",
+   "stars": 1015,
+   "updated": "2026-12-28",
+   "language": "Rust"
   },
   {
    "name": "Aenvo/MuseLink",
    "url": "https://github.com/Aenvo/MuseLink",
    "category": "桥接与客户端",
    "desc": "扩展 Muse 在你自己电脑上的能力：把任务派发到本地机器执行，让云端 Muse 能指挥本地设备。",
-   "stars": 1006,
+   "stars": 1007,
    "updated": "2026-12-28",
    "language": "Rust"
   },
@@ -70,9 +196,18 @@
    "url": "https://github.com/shuo4476-ship-it/muse-active-learning",
    "category": "技能",
    "desc": "Muse 主动学习技能：遇到不会的事主动去 GitHub 学习，经用户确认后使用，并沉淀为记忆和技能。",
-   "stars": 836,
+   "stars": 837,
    "updated": "2026-12-11",
    "language": ""
+  },
+  {
+   "name": "WenyuChiou/ai-research-skills",
+   "url": "https://github.com/WenyuChiou/ai-research-skills",
+   "category": "技能目录",
+   "desc": "通用 SKILL.md 科研技能目录：文献综述、研究设计、学术写作等研究工作流。",
+   "stars": 773,
+   "updated": "2026-12-29",
+   "language": "Python"
   },
   {
    "name": "nyanshiba/muse-tan",
@@ -81,6 +216,69 @@
    "desc": "一位用户为自己的 Muse 伙伴精选的技能集，偏浏览器与日常陪伴场景，可作个性化技能参考。",
    "stars": 711,
    "updated": "2026-12-21",
+   "language": "Python"
+  },
+  {
+   "name": "ssesweb/local-mcp",
+   "url": "https://github.com/ssesweb/local-mcp",
+   "category": "连接器",
+   "desc": "免费开源的本地 MCP 服务器，让 Muse 等智能体控制你的 Windows 或 Mac 电脑。",
+   "stars": 634,
+   "updated": "2026-12-29",
+   "language": "JavaScript"
+  },
+  {
+   "name": "www222fff/muse2api",
+   "url": "https://github.com/www222fff/muse2api",
+   "category": "桥接与客户端",
+   "desc": "muse.ai 的 OpenAI 兼容异步网关，支持多种驱动方式。逆向封装类项目有账号与条款风险，只做了解。",
+   "stars": 539,
+   "updated": "2026-12-26",
+   "language": "Python"
+  },
+  {
+   "name": "mxyhi/ok-skills",
+   "url": "https://github.com/mxyhi/ok-skills",
+   "category": "技能目录",
+   "desc": "精选 AI 编程智能体技能与 AGENTS.md  playbook 合集，兼容多种智能体工具。",
+   "stars": 522,
+   "updated": "2026-12-22",
+   "language": "Shell"
+  },
+  {
+   "name": "qybaihe/botark",
+   "url": "https://github.com/qybaihe/botark",
+   "category": "桥接与客户端",
+   "desc": "把 Meta Muse 等多个个人智能体汇到一个原生应用里统一管理。",
+   "stars": 471,
+   "updated": "2026-12-29",
+   "language": "TypeScript"
+  },
+  {
+   "name": "phuryn/grok-build-vscode",
+   "url": "https://github.com/phuryn/grok-build-vscode",
+   "category": "桥接与客户端",
+   "desc": "VS Code 里统一使用 Muse Code 等多种编程智能体的图形界面扩展。",
+   "stars": 435,
+   "updated": "2026-12-29",
+   "language": "TypeScript"
+  },
+  {
+   "name": "futantan/agent-skills.md",
+   "url": "https://github.com/futantan/agent-skills.md",
+   "category": "资源导航",
+   "desc": "智能体技能发现站，帮你找到优质的 Agent Skills 项目。",
+   "stars": 423,
+   "updated": "2026-12-25",
+   "language": "TypeScript"
+  },
+  {
+   "name": "aqua5230/usage",
+   "url": "https://github.com/aqua5230/usage",
+   "category": "运维工具",
+   "desc": "把 Muse Code 等编程智能体的额度用量常驻显示在屏幕上，方便盯 5 小时与每周限额。",
+   "stars": 408,
+   "updated": "2026-12-29",
    "language": "Python"
   },
   {
@@ -93,6 +291,15 @@
    "language": ""
   },
   {
+   "name": "tninja/ai-code-interface.el",
+   "url": "https://github.com/tninja/ai-code-interface.el",
+   "category": "桥接与客户端",
+   "desc": "Emacs 统一界面，支持 Muse Code 等多种编程智能体命令行。",
+   "stars": 313,
+   "updated": "2026-12-28",
+   "language": "Emacs Lisp"
+  },
+  {
    "name": "x-half/voice-clone-tts",
    "url": "https://github.com/x-half/voice-clone-tts",
    "category": "技能",
@@ -102,11 +309,20 @@
    "language": "Python"
   },
   {
+   "name": "deepnovacore/NovaPersonalAgent",
+   "url": "https://github.com/deepnovacore/NovaPersonalAgent",
+   "category": "桥接与客户端",
+   "desc": "Muse 风格的个人智能体，可跑在手机和电脑上，主打隐私优先。",
+   "stars": 303,
+   "updated": "2026-12-20",
+   "language": "TypeScript"
+  },
+  {
    "name": "lucaisgrowing/muse-switcher",
    "url": "https://github.com/lucaisgrowing/muse-switcher",
    "category": "桥接与客户端",
    "desc": "Meta Muse 的轻量桌面客户端，支持多账号隔离切换，适合同时用多个 Muse 账号的人。",
-   "stars": 297,
+   "stars": 298,
    "updated": "2026-12-29",
    "language": "TypeScript"
   },
@@ -129,6 +345,15 @@
    "language": "TypeScript"
   },
   {
+   "name": "jaxxchen003/muse-use-cases",
+   "url": "https://github.com/jaxxchen003/muse-use-cases",
+   "category": "资源导航",
+   "desc": "Muse 真实玩法合集，收录 X 上用户分享的高价值案例，优先有数字、可复制的用法。",
+   "stars": 266,
+   "updated": "2026-12-29",
+   "language": ""
+  },
+  {
    "name": "bytehola/muse-guardian",
    "url": "https://github.com/bytehola/muse-guardian",
    "category": "运维工具",
@@ -138,6 +363,33 @@
    "language": "JavaScript"
   },
   {
+   "name": "homieyangg/muse-auto-approve",
+   "url": "https://github.com/homieyangg/muse-auto-approve",
+   "category": "运维工具",
+   "desc": "Chrome 扩展，自动点 muse.ai 的审批卡片。方便但会绕过人工确认，安全上要慎用，只做了解。",
+   "stars": 204,
+   "updated": "2026-12-29",
+   "language": "JavaScript"
+  },
+  {
+   "name": "personalagentproxy/proxy",
+   "url": "https://github.com/personalagentproxy/proxy",
+   "category": "连接器",
+   "desc": "开源自托管的个人智能体接入层，把你的智能体连接到各种外部服务。",
+   "stars": 180,
+   "updated": "2026-12-16",
+   "language": "TypeScript"
+  },
+  {
+   "name": "mibgb65-cloud/OmniMail-APP",
+   "url": "https://github.com/mibgb65-cloud/OmniMail-APP",
+   "category": "连接器",
+   "desc": "本地优先的桌面邮件与智能体邮箱工作台，原生适配 Meta Muse 等主流邮箱。",
+   "stars": 143,
+   "updated": "2026-12-25",
+   "language": "Go"
+  },
+  {
    "name": "muse-skill-collection/muse-skills-collection",
    "url": "https://github.com/muse-skill-collection/muse-skills-collection",
    "category": "技能目录",
@@ -145,6 +397,15 @@
    "stars": 138,
    "updated": "2026-11-27",
    "language": ""
+  },
+  {
+   "name": "HarjjotSinghh/helicon",
+   "url": "https://github.com/HarjjotSinghh/helicon",
+   "category": "桥接与客户端",
+   "desc": "Meta Muse Code 命令行的开源桌面应用与 VS Code 扩展，带会话、内联差异查看。",
+   "stars": 125,
+   "updated": "2026-12-28",
+   "language": "TypeScript"
   },
   {
    "name": "useapi/muse-api",
@@ -185,8 +446,8 @@
   {
    "name": "Mengv0320/muse-hub",
    "url": "https://github.com/Mengv0320/muse-hub",
-   "category": "社区项目",
-   "desc": "Open-source, self-hosted multi-agent AI workspace: group chat, shared task board, live VM takeover, native SOUL files, OpenAI-compatible gateway. Built on Meta Muse.",
+   "category": "桥接与客户端",
+   "desc": "开源自托管多智能体工作区：群聊、共享任务板、虚拟机接管。",
    "stars": 91,
    "updated": "2026-12-28",
    "language": "Python"
@@ -194,11 +455,20 @@
   {
    "name": "Apolotary/controlanything",
    "url": "https://github.com/Apolotary/controlanything",
-   "category": "社区项目",
-   "desc": "Point at a device in WebXR. Ask Meta Muse to write its connector and generate spatial controls live. Quest 3 plus phone and webcam demos.",
+   "category": "连接器",
+   "desc": "在 WebXR 里指向一台设备，让 Meta Muse 写连接器生成空间控制界面，偏实验性。",
    "stars": 71,
    "updated": "2026-11-04",
    "language": "TypeScript"
+  },
+  {
+   "name": "JohnWangggg/magpie-muse-web",
+   "url": "https://github.com/JohnWangggg/magpie-muse-web",
+   "category": "桥接与客户端",
+   "desc": "muse.ai 的浏览器插件，支持多账号登录使用 Muse Spark 模型。",
+   "stars": 68,
+   "updated": "2026-12-24",
+   "language": "JavaScript"
   },
   {
    "name": "cszach/awesome-muse",
@@ -208,6 +478,15 @@
    "stars": 65,
    "updated": "2026-12-14",
    "language": ""
+  },
+  {
+   "name": "shehryarsaroya/agenttransfer",
+   "url": "https://github.com/shehryarsaroya/agenttransfer",
+   "category": "连接器",
+   "desc": "给智能体之间传文件的共享盘，任何智能体都能收发，适合多智能体协作。",
+   "stars": 51,
+   "updated": "2026-10-02",
+   "language": "Go"
   },
   {
    "name": "ysenman/feishu-muse-bridge",
@@ -255,6 +534,15 @@
    "language": ""
   },
   {
+   "name": "pgquiles/opencode-muse",
+   "url": "https://github.com/pgquiles/opencode-muse",
+   "category": "桥接与客户端",
+   "desc": "给 OpenCode 用的 Muse Code 订阅插件，在 OpenCode 里用 Muse 的编程能力。",
+   "stars": 21,
+   "updated": "2026-12-20",
+   "language": "TypeScript"
+  },
+  {
    "name": "wahyunuriman999/Muse-Skill-Hub",
    "url": "https://github.com/wahyunuriman999/Muse-Skill-Hub",
    "category": "技能运行时",
@@ -266,8 +554,8 @@
   {
    "name": "ezcat207/awesome-meta-muse",
    "url": "https://github.com/ezcat207/awesome-meta-muse",
-   "category": "社区项目",
-   "desc": "A curated, source-linked catalog of 150+ real things people have done with Meta Muse (Meta's personal AI agent), organized by category.",
+   "category": "资源导航",
+   "desc": "150 多个 Meta Muse 真实使用案例的精选目录，附来源链接。",
    "stars": 13,
    "updated": "2026-09-23",
    "language": ""

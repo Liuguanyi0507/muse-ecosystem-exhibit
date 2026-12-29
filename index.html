@@ -48,7 +48,7 @@
 <footer>数据来自 GitHub 公开仓库，解释为中文整理，仅供学习参考。安装任何技能前请先阅读其 SKILL.md，确认来源可信。</footer>
 <script>
 let DATA = {items:[]}, cat = "全部";
-const COLORS = {"全部":"#e3eef8","技能目录":"#e6f0e4","连接器":"#fdeeda","桥接与客户端":"#e8e4f6","技能":"#fde7ef","运维工具":"#e2f2f0","资源导航":"#fdf3d8","社区项目":"#eef0f3"};
+const COLORS = {"全部":"#e3eef8","技能目录":"#e6f0e4","连接器":"#fdeeda","桥接与客户端":"#e8e4f6","技能":"#fde7ef","运维工具":"#e2f2f0","资源导航":"#fdf3d8","社区项目":"#eef0f3","官方资源":"#d9ecf7"};
 const colorOf = c => COLORS[c] || "#eef0f3";
 async function load(){
   try { DATA = await (await fetch("data.json?t="+Date.now())).json(); }
