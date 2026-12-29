@@ -66,14 +66,51 @@ CURATED = {
  "HarjjotSinghh/helicon": ("桥接与客户端", "Meta Muse Code 命令行的开源桌面应用与 VS Code 扩展，带会话、内联差异查看。"),
  "Mengv0320/muse-hub": ("桥接与客户端", "开源自托管多智能体工作区：群聊、共享任务板、虚拟机接管。"),
  "ezcat207/awesome-meta-muse": ("资源导航", "150 多个 Meta Muse 真实使用案例的精选目录，附来源链接。"),
+ "samirlindskog538-web/muse-wechat-ilink-skill": ("桥接与客户端", "基于腾讯 iLink 协议把 Muse 接进微信的技能项目，带主人绑定、消息轮询、主动推送与守护进程，适合想在微信里使唤 Muse 的人。"),
+ "WaterTian/wechat-devtools-mcp": ("连接器", "微信开发者工具的 MCP 服务器加技能，让 Muse 等智能体能操作小程序开发工具做调试与自动化测试。"),
+ "subinium/agf": ("运维工具", "本地编程智能体会话管理器，能跨 Muse Code、Claude Code、Codex 等工具查找、搜索并恢复之前的会话。"),
+ "BrokkAi/mjolnir": ("桥接与客户端", "多编程智能体管理台，统一调度 Muse Code、Codex、Claude Code 等，带持久会话、隔离环境与额度管理。"),
+ "avirtual/clodex": ("桥接与客户端", "可视化管理多支编程智能体队伍的工具，真终端加任务看板，适合同时跑多个智能体干活。"),
+ "TimeLovercc/mojito": ("桥接与客户端", "本地运行的个人智能体，定位是云端个人 AI 的本地替代，强调数据留在自己手里、越用越懂你。"),
+ "meta-models/muse-code-sdk": ("官方资源", "Meta 官方的 Muse Code SDK 与文档，讲如何用程序方式控制 Muse Code 做自动化。"),
+ "dahjah/muse-vm-hacks": ("运维工具", "把 Muse 的云端环境改造成可 SSH 登录的虚拟机的折腾指南，带 Nix 包管理器等配置思路，偏极客向。"),
+ "znc15/MuseConnect": ("桥接与客户端", "自托管 Docker 网关，把 muse.ai 桥接到 QQ、Telegram，并带一个网页控制台统一管理。"),
+ "reblox01/LearnMuse": ("技能", "给 Muse 加自我改进能力的技能包：后台复盘、经验沉淀，让 Muse 从每次任务里学到东西。"),
+ "meta-models/legal-agent-workshop": ("官方资源", "Meta 官方的法律智能体工作坊代码，用 Muse Code 与 Muse Spark 搭建法律方向的 AI 智能体，可作行业应用参考。"),
+ "HUANG-J-J/muse-skill-scout": ("技能", "技能侦察兵：去 X 上找被真实用户夸过的 GitHub 技能仓库，再到 GitHub 核查质量，帮你筛掉水分技能。"),
+ "Atlas-Agents-Hub/muse-hub": ("技能目录", "Muse 定制中心：15 个专家助手、五千多个可搜索技能、近四百条工作流，还有现成的规划类空间模板。"),
+ "robzilla1738/muse-desktop": ("桥接与客户端", "Muse Code 的跨平台桌面伴侣应用，支持真实命令行会话与语音输入，非官方。"),
+ "99apps-id/muse-relay-mcp": ("桥接与客户端", "MCP 中继服务器，把你在 muse.ai 上的个人 Muse 暴露成工具，供其他编程智能体与编辑器调用。"),
+ "krewbot-organization/LocalMuse": ("桥接与客户端", "Mac 与 iPhone 上的开源 Muse 平替，主打本地模型一键运行，数据不出设备。"),
+ "rinke-zk/muse-doctor": ("运维工具", "Muse 工作区体检工具：查泄露的密钥、危险指令、坏掉的技能、过大的上下文与死链，适合定期自查。"),
+ "yodeput/mused": ("桥接与客户端", "给个人 Muse 云端智能体做的 ACP 与 MCP 服务器，让其他工具能以标准协议接入你的 Muse。"),
+ "AIPMAndy/muse-guide": ("资源导航", "Meta Muse 中文保姆级攻略：28 章实战、80 条任务指令、12 套流程与安全检查，非官方，新手友好。"),
+ "RandyNorthrup/muse-spark-code": ("桥接与客户端", "把 Muse Spark 接进 Zed、JetBrains、Neovim、Emacs 等编辑器的 ACP 适配项目，非官方。"),
+ "inuro/muse-chat-relay": ("技能", "任务交接技能：把手头工作整理成自包含的交接说明，转交给专门的侧边对话继续推进。"),
+ "alan8983/muse-mcp-bridge": ("连接器", "极简 MCP 任务收件箱，让 Claude、Gemini 与 Meta Muse 之间能互相派活交接，一个 Python 文件搞定。"),
+ "CYH0415/muse-tuning-guide": ("运维工具", "Muse 调优指南与诊断技能，专治记忆膨胀、规则冲突、上下文爆炸与安全边界问题，附脱敏模板。"),
+ "z1010223zero-pixel/telegram-muse-bridge": ("桥接与客户端", "自托管的 Telegram 与微信桥接，基于 Gadget SDK，支持多账号机器人与原生审批卡片。"),
+ "useburner/burner": ("连接器", "给 AI 助手配一部实体备用手机的项目，让智能体能通过真实设备收发消息与验证码之外的日常事务。"),
+ "Josh-Archer/homeassistant-addon-muse-gadget": ("连接器", "Home Assistant 插件，通过 Muse Gadget SDK 把 Meta Muse 接进智能家居系统。"),
+ "iamvista/awesome-muse-map-tw": ("资源导航", "台湾社区整理的 Muse 学习资源地图：教学、实测、案例与可照抄的指令，十站路线循序渐进。"),
+ "sys-dissect/meta-muse-sandbox-architecture": ("运维工具", "对 Muse 智能体运行时沙盒的独立黑盒验证与测量研究，想了解 Muse 底层隔离机制可以看它。"),
+ "ana52070/museai-acp": ("桥接与客户端", "muse.ai 个人智能体的 ACP 适配器，单进程运行，不需要公网隧道或无头浏览器。"),
+ "rody8708/zendrhax-link": ("桥接与客户端", "把 Windows 电脑变成 Muse 设备的社区应用，非官方，适合想让 Muse 触达本地电脑的人。"),
+ "camirian/agent-connector-launch-kit": ("连接器", "连接器开发启动套件：基于 OpenAPI 构建安全的智能体连接器，带测试、元数据与提交准备工具。"),
+ "BrokkAi/muse-acp": ("桥接与客户端", "在 Zed、IntelliJ 等 JetBrains 编辑器里用 Muse Code 的 ACP 适配器，零依赖 Rust 实现。"),
+ "hoandesign/portal-muse-bridge": ("桥接与客户端", "把 Meta Portal 改造成 Muse 小工具的项目，还能把智能戒指的语音笔记送进 Muse。"),
+ "leungcheukfai/muse-gadget-zh-hant": ("桥接与客户端", "繁体中文社区版 Muse Gadgets SDK，ESP32 硬件、中文界面、语音回复与网页烧录，非官方分支。"),
+ "brooks376/Awesome-Muse-Code-information": ("资源导航", "社区维护的 Muse Code 资源大全，汇总这个终端编程智能体的资料与玩法。"),
+ "cwybruce/awesome-muse-use-cases": ("资源导航", "Meta Muse 真实使用案例精选集，每日更新，找灵感时翻一翻。"),
+ "Jani-shiv/awesome-muse-skills": ("技能目录", "开源 SKILL.md 技能库，每个工作领域一个具体技能，共 39 个，可按需挑选参考。"),
 }
 
 BLOCK = {"asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse"}
-QUERIES = ["muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors", "meta muse", "muse.ai", "muse code", "muse plugin"]
+QUERIES = ["topic:meta-muse", "topic:muse-ai", "muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors", "meta muse", "meta-muse", "muse.ai", "muse code", "muse plugin", "muse gadget", "muse bridge", "muse wechat", "muse telegram"]
 
 def fetch(q):
     url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode(
-        {"q": q, "sort": "stars", "order": "desc", "per_page": 20})
+        {"q": q, "sort": "stars", "order": "desc", "per_page": 50})
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
                                                 "User-Agent": "liuguan-yi-exhibit"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -88,9 +125,12 @@ def main():
                 if name in BLOCK:
                     continue
                 blob = (name + " " + (it.get("description") or "")).lower()
-                if any(b in blob for b in ["musescore","museum","eeg headband","muse video","muse image","muse-video","muse-image"]):
+                if any(b in blob for b in ["musescore","museum","eeg headband","muse video","muse image","muse-video","muse-image","invite code","referral","邀请码","互助池"]):
                     continue
-                if name not in CURATED and not any(k in blob for k in ["muse.ai","meta muse","muse skill","muse agent","muse connector","muse mcp","muse code","museai","muse ai"]):
+                # Only reviewed projects are exhibited. Search casts a wide net
+                # for fresh metadata, but unreviewed finds stay off the site
+                # until a curator adds them to CURATED with a Chinese explainer.
+                if name not in CURATED:
                     continue
                 repos[name] = it
         except Exception as e:
@@ -130,8 +170,9 @@ def main():
         if name not in seen and name in CURATED:
             items.append(i)
     items.sort(key=lambda x: -x["stars"])
+    items = items[:100]
     data = {"generated_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
-            "count": len(items), "items": items[:120]}
+            "count": len(items), "items": items}
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
