@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:33",
+ "generated_at": "2026-12-30 00:13",
  "count": 31,
  "items": [
   {
@@ -7,7 +7,7 @@
    "url": "https://github.com/nano-muse/nanoMuse",
    "category": "桥接与客户端",
    "desc": "开源个人智能体，可跑在自己的各种设备上，带长期记忆与技能系统，是 Muse 形态的开源平替探索。",
-   "stars": 5106,
+   "stars": 5107,
    "updated": "2026-12-29",
    "language": "Kotlin"
   },
@@ -16,7 +16,7 @@
    "url": "https://github.com/andrew-babo/muse4ai",
    "category": "桥接与客户端",
    "desc": "开源桌面应用，给 Muse 账号配上长期身份、记忆和技能，还能让 Claude、ChatGPT、Cursor 等其他智能体通过 MCP、REST 或命令行给它派活。",
-   "stars": 2935,
+   "stars": 2937,
    "updated": "2026-12-29",
    "language": "TypeScript"
   },
@@ -34,16 +34,16 @@
    "url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
    "category": "桥接与客户端",
    "desc": "微信与 Muse 的桥接项目，让你在微信里也能和 Muse 对话办事，适合习惯微信生态的用户。",
-   "stars": 1285,
-   "updated": "",
-   "language": ""
+   "stars": 1289,
+   "updated": "2026-12-29",
+   "language": "Python"
   },
   {
    "name": "aicodedecode/awesome-muse-skills",
    "url": "https://github.com/aicodedecode/awesome-muse-skills",
    "category": "技能目录",
    "desc": "目前最大的 Muse 技能目录，收录三千多个 SKILL.md 技能，覆盖设计、数据、开发等类别。想给 Muse 加新本事，先来这里搜，打开技能文件复制进对话就能用。",
-   "stars": 1103,
+   "stars": 1105,
    "updated": "2026-12-28",
    "language": "Python"
   },
@@ -61,7 +61,7 @@
    "url": "https://github.com/Aenvo/MuseLink",
    "category": "桥接与客户端",
    "desc": "扩展 Muse 在你自己电脑上的能力：把任务派发到本地机器执行，让云端 Muse 能指挥本地设备。",
-   "stars": 1005,
+   "stars": 1006,
    "updated": "2026-12-28",
    "language": "Rust"
   },
@@ -70,7 +70,7 @@
    "url": "https://github.com/shuo4476-ship-it/muse-active-learning",
    "category": "技能",
    "desc": "Muse 主动学习技能：遇到不会的事主动去 GitHub 学习，经用户确认后使用，并沉淀为记忆和技能。",
-   "stars": 832,
+   "stars": 836,
    "updated": "2026-12-11",
    "language": ""
   },
@@ -79,7 +79,7 @@
    "url": "https://github.com/nyanshiba/muse-tan",
    "category": "技能目录",
    "desc": "一位用户为自己的 Muse 伙伴精选的技能集，偏浏览器与日常陪伴场景，可作个性化技能参考。",
-   "stars": 710,
+   "stars": 711,
    "updated": "2026-12-21",
    "language": "Python"
   },
@@ -115,7 +115,7 @@
    "url": "https://github.com/nikships/muse-cli",
    "category": "桥接与客户端",
    "desc": "Muse 的命令行客户端，在终端里调用 Muse，适合开发者把 Muse 塞进自己的脚本和工作流。",
-   "stars": 283,
+   "stars": 284,
    "updated": "2026-12-24",
    "language": "Python"
   },
@@ -178,7 +178,7 @@
    "url": "https://github.com/Anil-matcha/awesome-muse-connectors",
    "category": "连接器",
    "desc": "Muse 连接器目录，逐个标注能力、认证方式和权限说明。想让 Muse 接入新服务前，先在这里查有没有现成的。",
-   "stars": 93,
+   "stars": 94,
    "updated": "2026-11-25",
    "language": "Python"
   },
@@ -196,7 +196,7 @@
    "url": "https://github.com/Apolotary/controlanything",
    "category": "社区项目",
    "desc": "Point at a device in WebXR. Ask Meta Muse to write its connector and generate spatial controls live. Quest 3 plus phone and webcam demos.",
-   "stars": 70,
+   "stars": 71,
    "updated": "2026-11-04",
    "language": "TypeScript"
   },
