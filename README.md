@@ -1,4 +1,4 @@
-# Muse 技能知识展
+# Muse Ecosystem Exhibit
 
 整理 GitHub 上能加强 Muse 能力的项目：技能目录、连接器、桥接客户端、MCP 与运维工具。每个项目附中文解释，点名字直达仓库。
 
