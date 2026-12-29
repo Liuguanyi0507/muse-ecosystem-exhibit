@@ -53,6 +53,9 @@
   .foot { margin-top:14px; font-size:.8rem; opacity:.7; display:flex; gap:14px; flex-wrap:wrap; }
   footer { text-align:center; padding:0 20px 40px; font-size:.85rem; opacity:.7; line-height:1.8; }
   .empty { grid-column:1/-1; text-align:center; opacity:.8; padding:40px 0; }
+  .sortlabel { font-size:.88rem; color:#5b7a97; align-self:center; }
+  .chip.sort { background:rgba(255,255,255,.55); }
+  .chip.sort.on { background:#e3eef8; }
   @media (prefers-reduced-motion: reduce){ *{animation:none!important; transition:none!important} .card,h1 span{opacity:1;transform:none} }
 </style>
 </head>
@@ -67,10 +70,23 @@
   <input id="q" class="glass" type="search" placeholder="搜索项目名或关键词…">
 </div>
 <div class="bar" id="cats"></div>
+<div class="bar" id="sorts">
+  <span class="sortlabel">排序</span>
+  <button class="chip glass sort on" data-s="stars">星标最高</button>
+  <button class="chip glass sort" data-s="recent">最近更新</button>
+  <button class="chip glass sort" data-s="oldest">最久未更新</button>
+  <button class="chip glass sort" data-s="name">名称 A-Z</button>
+</div>
 <main id="grid"></main>
 <footer>数据来自 GitHub 公开仓库，解释为中文整理，仅供学习参考。安装任何技能前请先阅读其 SKILL.md，确认来源可信。</footer>
 <script>
-let DATA = {items:[]}, cat = "全部";
+let DATA = {items:[]}, cat = "全部", sort = "stars";
+const SORTERS = {
+  stars:  (a,b) => b.stars - a.stars,
+  recent: (a,b) => (b.updated||"").localeCompare(a.updated||"") || b.stars - a.stars,
+  oldest: (a,b) => (a.updated||"9999").localeCompare(b.updated||"9999") || b.stars - a.stars,
+  name:   (a,b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase())
+};
 const COLORS = {"全部":"#e3eef8","技能目录":"#e6f0e4","连接器":"#fdeeda","桥接与客户端":"#e8e4f6","技能":"#fde7ef","运维工具":"#e2f2f0","资源导航":"#fdf3d8","社区项目":"#eef0f3","官方资源":"#d9ecf7"};
 const colorOf = c => COLORS[c] || "#eef0f3";
 // 标题逐字入场（React Bits 风格，原生复刻）
@@ -95,18 +111,19 @@ async function load(){
   const cats = ["全部", ...new Set(DATA.items.map(i=>i.category))];
   document.getElementById("cats").innerHTML = cats.map(c =>
     `<button class="chip glass${c===cat?" on":""}" data-c="${c}" style="background:${colorOf(c)}cc">${c}</button>`).join("");
-  document.querySelectorAll(".chip").forEach(b => b.onclick = () => { cat = b.dataset.c; load2(); });
+  document.querySelectorAll("#cats .chip").forEach(b => b.onclick = () => { cat = b.dataset.c; load2(); });
   render();
 }
 function load2(){
-  document.querySelectorAll(".chip").forEach(b => b.classList.toggle("on", b.dataset.c===cat));
+  document.querySelectorAll("#cats .chip").forEach(b => b.classList.toggle("on", b.dataset.c===cat));
   render();
 }
 function render(){
   const q = document.getElementById("q").value.trim().toLowerCase();
   const items = DATA.items.filter(i =>
     (cat==="全部" || i.category===cat) &&
-    (!q || (i.name+" "+i.desc+" "+i.category).toLowerCase().includes(q)));
+    (!q || (i.name+" "+i.desc+" "+i.category).toLowerCase().includes(q)))
+    .sort(SORTERS[sort]);
   document.getElementById("grid").innerHTML = items.length ? items.map((i,idx) => `
     <article class="card glass" style="animation-delay:${Math.min(idx,24)*40}ms">
       <span class="tag" style="background:${colorOf(i.category)}">${i.category}</span>
@@ -117,6 +134,11 @@ function render(){
     : `<div class="empty">没有匹配的项目，换个关键词试试。</div>`;
 }
 document.getElementById("q").addEventListener("input", render);
+document.querySelectorAll(".chip.sort").forEach(b => b.onclick = () => {
+  sort = b.dataset.s;
+  document.querySelectorAll(".chip.sort").forEach(x => x.classList.toggle("on", x===b));
+  render();
+});
 load();
 </script>
 </body>
