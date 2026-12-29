@@ -170,7 +170,7 @@ def main():
         if name not in seen and name in CURATED:
             items.append(i)
     items.sort(key=lambda x: -x["stars"])
-    items = items[:100]
+    # no fixed cap: the exhibit keeps growing as new projects are curated
     data = {"generated_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
             "count": len(items), "items": items}
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
