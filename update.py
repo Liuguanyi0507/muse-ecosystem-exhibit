@@ -103,9 +103,28 @@ CURATED = {
  "brooks376/Awesome-Muse-Code-information": ("资源导航", "社区维护的 Muse Code 资源大全，汇总这个终端编程智能体的资料与玩法。"),
  "cwybruce/awesome-muse-use-cases": ("资源导航", "Meta Muse 真实使用案例精选集，每日更新，找灵感时翻一翻。"),
  "Jani-shiv/awesome-muse-skills": ("技能目录", "开源 SKILL.md 技能库，每个工作领域一个具体技能，共 39 个，可按需挑选参考。"),
+ "Chisiki1/muse-agent-operations-kit": ("运维工具", "长期运营个人智能体的实操套件：自我改进循环、验证纪律与机制生命周期管理，带参考脚本，适合把 Muse 用成长期伙伴的人。"),
+ "webcoyote/sandvault": ("运维工具", "在 macOS 独立用户账号与沙盒里隔离运行 Muse 等编程智能体，给智能体划清权限边界。"),
+ "pdparchitect/noodle": ("桥接与客户端", "开源个人智能体桌面应用，定位是 Muse 等云端个人助手的替代探索。"),
+ "akseolabs-seo/AK-Threads-booster": ("技能", "为 Muse 等个人智能体打造的 Threads 运营技能，帮账号做内容策略与算法适配。"),
+ "imkofty/Hermuse": ("桥接与客户端", "为 Muse 打造的个人智能体栈：Hermes 加路由与 Telegram 网关，带自动安装、隧道与看门狗，可跑在 VPS 或自己的 Mac 上。"),
+ "fuzionix/muse-os": ("桥接与客户端", "桌面风格的 Muse 空间，集文件、终端、编辑器、预览与系统状态于一体。"),
+ "levi-qiao/herdr-agent-usage": ("运维工具", "在 Herdr 里查看 Muse 等多种编程智能体的额度用量与上下文占用，方便盯限额。"),
+ "runta-dev/errand": ("桥接与客户端", "开源的个人智能体团队方案，智能体有自己的云端电脑，定位对标 Muse 等产品。"),
+ "hypery11/muse-gadget-everywhere": ("连接器", "把手边的安卓手机、平板、电视变成 Muse 小工具：叫醒、展示卡片、来电响铃，无需 root。"),
+ "oaze-aigc/wechat-official-account-ops-skill": ("技能", "微信公众号全链路托管技能：选题、写稿、配图、排版到定时群发，发表前由管理员扫码确认。"),
+ "Blackman99/deskfolk": ("桥接与客户端", "开源桌面智能体应用，定位是 Muse 等云端助手的本地替代，强调界面与性能。"),
+ "Agentic-System-Lab/harness-relay": ("桥接与客户端", "本地智能体工作台，把 Muse Code 等多种编程智能体命令行汇到一处统一调度。"),
+ "trrrrrryg/muse-computeruse": ("连接器", "为 Muse 打造的远程 Windows 桌面控制：UI 自动化加桥接服务与自愈隧道。"),
+ "mandarwagh9/botroster": ("桥接与客户端", "开源自托管的个人智能体应用，定位对标 Meta Muse 等云端助手。"),
+ "dylanma8232-art/Daming-OS": ("连接器", "本地记忆系统：零依赖 MCP 主动记忆，犯错即记、以新换旧，适配 Muse 等智能体。"),
+ "JackalZheng/deskbridge-windows": ("桥接与客户端", "非官方 Muse Windows 桌面应用加本地桥接，让 Muse 经私人 Tailscale 网络操作你的电脑。"),
+ "h4rcakedv/muse2gate": ("桥接与客户端", "自托管网关，从 WhatsApp、Telegram、网页或 API 使用 Muse，带自动审批。"),
+ "EtienneLescot/muse-desktop": ("桥接与客户端", "Muse Code 桌面应用，可选开启电脑操控，让它看屏幕并操作 Windows 应用。"),
+ "seekstars306/muse-launcher": ("桥接与客户端", "muse.ai 多账号安卓启动器：账号隔离、每账号独立代理、全屏沉浸。多账号使用有平台规则风险，只做了解。"),
 }
 
-BLOCK = {"asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse"}
+BLOCK = {"asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse","museaigen/awesome-muse-prompts","NeptuneHub/AudioMuse-AI","Tingsokolov/unity-muse","ghchen99/mcp-musescore","kakawaa/muse-JP-Reg","ai-deal-radar/muse-pool-hub","hhanzla/HM-Muse-Account-Creator","waw666waw666/MuseAutoApprove","celiarceron-byte/meta-muse-wonder-code-subscription"}
 QUERIES = ["topic:meta-muse", "topic:muse-ai", "muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors", "meta muse", "meta-muse", "muse.ai", "muse code", "muse plugin", "muse gadget", "muse bridge", "muse wechat", "muse telegram"]
 
 def fetch(q):
