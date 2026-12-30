@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 09:29",
+ "generated_at": "2026-12-30 10:14",
  "count": 119,
  "items": [
   {
@@ -34,7 +34,7 @@
    "url": "https://github.com/ZiChuanLan/Resource-radar",
    "category": "技能",
    "desc": "资讯资源聚合雷达：上百个源定时采集、AI 二审过滤、Telegram 推送，适配 Muse 等个人助手。",
-   "stars": 6563,
+   "stars": 6571,
    "updated": "2026-12-29",
    "language": "TypeScript"
   },
@@ -43,7 +43,7 @@
    "url": "https://github.com/nano-muse/nanoMuse",
    "category": "桥接与客户端",
    "desc": "开源个人智能体，可跑在自己的各种设备上，带长期记忆与技能系统，是 Muse 形态的开源平替探索。",
-   "stars": 5114,
+   "stars": 5116,
    "updated": "2026-12-29",
    "language": "Kotlin"
   },
@@ -79,7 +79,7 @@
    "url": "https://github.com/czg86389-hub/muse2api",
    "category": "桥接与客户端",
    "desc": "把 muse.ai 封装成 OpenAI 兼容接口的项目，支持多账号池轮转，让其他工具以 API 方式调用 Muse。注意此类逆向封装有账号与条款风险，只做了解。",
-   "stars": 2870,
+   "stars": 2872,
    "updated": "2026-12-25",
    "language": "Python"
   },
@@ -97,7 +97,7 @@
    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
    "category": "技能",
    "desc": "代码生成视频技能包，Muse 等多种智能体可用，含视频逆向取证、提示词反推与六语言切换。",
-   "stars": 1954,
+   "stars": 1956,
    "updated": "2026-12-28",
    "language": "Python"
   },
@@ -115,7 +115,7 @@
    "url": "https://github.com/jasonbitsmith/muse-skills",
    "category": "技能目录",
    "desc": "300 条 Muse 技能，每条一句话讲清痛点加三步做法，点开就能参考使用，适合快速找灵感。",
-   "stars": 1822,
+   "stars": 1823,
    "updated": "2026-10-20",
    "language": ""
   },
@@ -133,7 +133,7 @@
    "url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
    "category": "桥接与客户端",
    "desc": "微信与 Muse 的桥接项目，让你在微信里也能和 Muse 对话办事，适合习惯微信生态的用户。",
-   "stars": 1307,
+   "stars": 1311,
    "updated": "2026-12-29",
    "language": "Python"
   },
@@ -142,7 +142,7 @@
    "url": "https://github.com/hashgraph-online/hol-guard",
    "category": "运维工具",
    "desc": "开源智能体安全防护，给 AI 智能体做杀毒式检查，并号称能省下可观的 token 开销。",
-   "stars": 1268,
+   "stars": 1269,
    "updated": "2026-12-30",
    "language": "Rust"
   },
@@ -160,7 +160,7 @@
    "url": "https://github.com/aicodedecode/awesome-muse-skills",
    "category": "技能目录",
    "desc": "目前最大的 Muse 技能目录，收录三千多个 SKILL.md 技能，覆盖设计、数据、开发等类别。想给 Muse 加新本事，先来这里搜，打开技能文件复制进对话就能用。",
-   "stars": 1118,
+   "stars": 1119,
    "updated": "2026-12-28",
    "language": "Python"
   },
@@ -169,7 +169,7 @@
    "url": "https://github.com/win4r/MuseAI-Skills",
    "category": "技能目录",
    "desc": "muse.ai 技能与运行时的快照，含 68 个技能、工作流指南和连接器清单，想了解 Muse 内部技能长什么样可以看它。",
-   "stars": 1080,
+   "stars": 1081,
    "updated": "2026-12-01",
    "language": "HTML"
   },
@@ -291,6 +291,15 @@
    "language": "TypeScript"
   },
   {
+   "name": "sonlovinbot-team/Muse-animated-short-film",
+   "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
+   "category": "技能",
+   "desc": "在 Muse 上做动画短片的技能：从想法到成片，含角色、剧本与分镜流程。",
+   "stars": 408,
+   "updated": "2026-10-31",
+   "language": ""
+  },
+  {
    "name": "pdparchitect/noodle",
    "url": "https://github.com/pdparchitect/noodle",
    "category": "桥接与客户端",
@@ -309,15 +318,6 @@
    "language": "Python"
   },
   {
-   "name": "sonlovinbot-team/Muse-animated-short-film",
-   "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
-   "category": "技能",
-   "desc": "在 Muse 上做动画短片的技能：从想法到成片，含角色、剧本与分镜流程。",
-   "stars": 407,
-   "updated": "2026-10-31",
-   "language": ""
-  },
-  {
    "name": "akseolabs-seo/AK-Threads-booster",
    "url": "https://github.com/akseolabs-seo/AK-Threads-booster",
    "category": "技能",
@@ -325,6 +325,15 @@
    "stars": 331,
    "updated": "2026-12-10",
    "language": "Python"
+  },
+  {
+   "name": "lucaisgrowing/muse-switcher",
+   "url": "https://github.com/lucaisgrowing/muse-switcher",
+   "category": "桥接与客户端",
+   "desc": "Meta Muse 的轻量桌面客户端，支持多账号隔离切换，适合同时用多个 Muse 账号的人。",
+   "stars": 313,
+   "updated": "2026-12-30",
+   "language": "TypeScript"
   },
   {
    "name": "tninja/ai-code-interface.el",
@@ -340,18 +349,9 @@
    "url": "https://github.com/x-half/voice-clone-tts",
    "category": "技能",
    "desc": "Muse 声音克隆技能：用一小段参考音频克隆音色并合成语音。",
-   "stars": 311,
+   "stars": 312,
    "updated": "2026-12-12",
    "language": "Python"
-  },
-  {
-   "name": "lucaisgrowing/muse-switcher",
-   "url": "https://github.com/lucaisgrowing/muse-switcher",
-   "category": "桥接与客户端",
-   "desc": "Meta Muse 的轻量桌面客户端，支持多账号隔离切换，适合同时用多个 Muse 账号的人。",
-   "stars": 310,
-   "updated": "2026-12-30",
-   "language": "TypeScript"
   },
   {
    "name": "deepnovacore/NovaPersonalAgent",
@@ -394,7 +394,7 @@
    "url": "https://github.com/bytehola/muse-guardian",
    "category": "运维工具",
    "desc": "给 Muse 环境一键装探针、保活与持久化数据，并处理沙盒外联审批，偏进阶运维。",
-   "stars": 250,
+   "stars": 251,
    "updated": "2026-11-02",
    "language": "JavaScript"
   },
@@ -426,6 +426,15 @@
    "language": ""
   },
   {
+   "name": "fuzionix/muse-os",
+   "url": "https://github.com/fuzionix/muse-os",
+   "category": "桥接与客户端",
+   "desc": "桌面风格的 Muse 空间，集文件、终端、编辑器、预览与系统状态于一体。",
+   "stars": 192,
+   "updated": "2026-12-29",
+   "language": ""
+  },
+  {
    "name": "imkofty/Hermuse",
    "url": "https://github.com/imkofty/Hermuse",
    "category": "桥接与客户端",
@@ -433,15 +442,6 @@
    "stars": 189,
    "updated": "2026-11-22",
    "language": "Shell"
-  },
-  {
-   "name": "fuzionix/muse-os",
-   "url": "https://github.com/fuzionix/muse-os",
-   "category": "桥接与客户端",
-   "desc": "桌面风格的 Muse 空间，集文件、终端、编辑器、预览与系统状态于一体。",
-   "stars": 186,
-   "updated": "2026-12-29",
-   "language": ""
   },
   {
    "name": "personalagentproxy/proxy",
@@ -529,7 +529,7 @@
    "url": "https://github.com/hypery11/muse-gadget-everywhere",
    "category": "连接器",
    "desc": "把手边的安卓手机、平板、电视变成 Muse 小工具：叫醒、展示卡片、来电响铃，无需 root。",
-   "stars": 132,
+   "stars": 134,
    "updated": "2026-12-29",
    "language": "Kotlin"
   },
@@ -872,7 +872,7 @@
    "category": "资源导航",
    "desc": "Meta Muse 中文保姆级攻略：28 章实战、80 条任务指令、12 套流程与安全检查，非官方，新手友好。",
    "stars": 26,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "language": "HTML"
   },
   {
