@@ -123,16 +123,12 @@ CURATED = {
  "EtienneLescot/muse-desktop": ("桥接与客户端", "Muse Code 桌面应用，可选开启电脑操控，让它看屏幕并操作 Windows 应用。"),
  "seekstars306/muse-launcher": ("桥接与客户端", "muse.ai 多账号安卓启动器：账号隔离、每账号独立代理、全屏沉浸。多账号使用有平台规则风险，只做了解。"),
  "michael-denyer/pstack-claude": ("技能目录", "把一套严谨的智能体工作流适配到 Muse 等多种编程智能体，适合参考跨工具的技能与插件组织方式。"),
- "AFK-surf/Comma": ("桥接与客户端", "开源自托管的常驻个人智能体，带浏览器与电脑操控、文件处理和远程控制，定位是 Muse 等云端助手的自托管替代探索。"),
- "SouravBeraAkaSpeed/xiryn": ("桥接与客户端", "开源个人智能体，每个智能体在 Docker 里有独立 Linux 桌面，可自带模型密钥，并能从 Telegram 控制，强调数据留在自己电脑上。"),
- "egoist/lorca": ("桥接与客户端", "单人版的智能体聊天应用，带端到端加密，定位对标 Muse 等个人智能体产品。"),
  "beyondworks/aigit": ("桥接与客户端", "本地智能体群聊房间，把 Muse、Claude Code、Codex 等多个智能体聚到同一处对话协作。"),
  "xhluca/session-migrate": ("运维工具", "在 Muse Code、Claude Code、Codex 等 18 种编程智能体工具之间迁移会话，换工具时不用丢上下文。"),
  "Uki1206/muse-desk": ("桥接与客户端", "Muse 多账号桌面管理器，主打界面清爽与账号切换。多账号使用有平台规则风险，只做了解。"),
  "aozorae/muse-telegram-bridge": ("桥接与客户端", "跑在 Cloudflare Workers 上的 Telegram 与 Muse 中继，支持私聊分流、群聊讨论、附件与智能群管。"),
  "samyeei/Muse-charm-mosaico": ("连接器", "基于 Muse Gadget SDK 的 ESP 语音伙伴硬件，支持按键对话、中英文界面与手机配网，偏桌面陪伴设备。"),
  "Wode44398/muse-bridge": ("运维工具", "在 Muse 的云端环境里部署 Claude Code，并带多模型智能体工作台，适合进阶折腾。"),
- "AliSharjeell/PockoBots": ("桥接与客户端", "住在安卓手机里的开源个人智能体，定位是 Muse 等云端助手的手机本地替代探索。"),
  "shroomgaze/muse-app": ("桥接与客户端", "给 Muse 配上 Pi、OpenCode、Antigravity 等前端与命令行，并提供 OpenAI 兼容网关供其他工具调用。"),
  "styrigx/muse-playbook": ("资源导航", "中文 Muse 实用技巧与真实用例集，数百条内容按十大分类整理，适合找玩法灵感。"),
  "OatruDev/muse-hard-lessons-skills": ("技能", "从真实智能体翻车经验里提炼的 Muse 技能：工具声明核查、额度护栏、诚实邮件排查等，偏可靠性。"),
@@ -142,7 +138,7 @@ CURATED = {
  "bluman1/muse-connectors": ("连接器", "开源可审计的 Muse 连接器技能合集，想给 Muse 接新服务时可参考现成写法。"),
 }
 
-BLOCK = {"asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse","museaigen/awesome-muse-prompts","NeptuneHub/AudioMuse-AI","Tingsokolov/unity-muse","ghchen99/mcp-musescore","kakawaa/muse-JP-Reg","ai-deal-radar/muse-pool-hub","hhanzla/HM-Muse-Account-Creator","waw666waw666/MuseAutoApprove","celiarceron-byte/meta-muse-wonder-code-subscription","rehdtkdr-stack/muse-JP-Reg-public","Yuurisan-N1/Free-Museng","wtrg/meta-muse-bot","ePlus-DEV/muse-invite-hub","yahootattoo1-commits/1b-free-token-muse","Sh4maran/muse-ai-invite-code","Jasper1277/muse-video-replica","siri2moon/moonreel","xianyu110/awesome-muse-video-2-prompts"}
+BLOCK = {"AFK-surf/Comma","SouravBeraAkaSpeed/xiryn","egoist/lorca","AliSharjeell/PockoBots","asgeirtj/system_prompts_leaks","yejiming/MuseAI","WenyuChiou/academic-writing-skills","duckmartians/G-Labs-Studio","firstmuse-ai/local-turnstile-route","aikarjal/wilmai","nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide","anhnv02/file-mcp","phcodesage/anti-slop-atlas","hekaixin66-sketch/muse-studio","tungzu89/snap-video-by-museai","peichh/motion-muse","museaigen/awesome-muse-prompts","NeptuneHub/AudioMuse-AI","Tingsokolov/unity-muse","ghchen99/mcp-musescore","kakawaa/muse-JP-Reg","ai-deal-radar/muse-pool-hub","hhanzla/HM-Muse-Account-Creator","waw666waw666/MuseAutoApprove","celiarceron-byte/meta-muse-wonder-code-subscription","rehdtkdr-stack/muse-JP-Reg-public","Yuurisan-N1/Free-Museng","wtrg/meta-muse-bot","ePlus-DEV/muse-invite-hub","yahootattoo1-commits/1b-free-token-muse","Sh4maran/muse-ai-invite-code","Jasper1277/muse-video-replica","siri2moon/moonreel","xianyu110/awesome-muse-video-2-prompts"}
 QUERIES = ["topic:meta-muse", "topic:muse-ai", "muse skills", "awesome muse", "muse mcp", "muse agent skills", "muse connectors", "meta muse", "meta-muse", "muse.ai", "muse code", "muse plugin", "muse gadget", "muse bridge", "muse wechat", "muse telegram"]
 
 def fetch(q):
