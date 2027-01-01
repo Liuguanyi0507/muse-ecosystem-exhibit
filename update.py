@@ -148,7 +148,7 @@ CURATED = {
  "zr9959/auto-xhs": ("技能", "多平台自动运营发布技能：小红书、抖音、B站、公众号等七个平台，Muse 等智能体可用。"),
  "jekajeka2/crosswalk.to": ("连接器", "给 AI 智能体的留言板：文件分享、任务跟踪、邮箱与日历，Muse 等智能体都能发帖读写，带 MCP 接口。"),
  "oliver804/Local-Route-Launcher": ("运维工具", "跨平台按应用代理管理器，给 Muse、ChatGPT 等应用单独设代理一键启动，不用开系统代理。"),
- "DaBinBinah/Muse-app": ("桥接与客户端", "在 Muse 云端环境里跑微信，让 AI 读工作群、做日报、找重点、提待办并给回复建议。"),
+ "DaBinBinah/Muse-app": ("桥接与客户端", "在 Muse 云端环境里跑微信，让 AI 读工作群、做日报、找重点、提待办并给回复建议。微信挂云端有账号与隐私风险，只做了解。"),
  "niparato/muse-remote-control-extension": ("桥接与客户端", "Muse 浏览器扩展改修版，保持连接并能从手机或另一台电脑远程操作浏览器里的 Muse。"),
  "mlds-hk/whatsapp-muse-task-bridge": ("桥接与客户端", "自托管任务桥接，让 Muse 在白名单 WhatsApp 群里干活，非官方。"),
  "firstdreamlh/wechat-ilink-muse-kit": ("桥接与客户端", "微信 iLink 桥接套件：扫码绑定、消息队列、定时主动推送，带中文手册与一键自检。"),
@@ -159,7 +159,7 @@ CURATED = {
  "haoyu8717-ship-it/muse-local-agent": ("连接器", "本地智能体栈：把 Windows 电脑、Linux 云主机与安卓手机当一套系统控制，带 SSH/Tailscale 桥接。"),
  "chenhunghan/garmin-mcp-app": ("连接器", "Garmin Connect 的 MCP 服务器，让 Muse 等助手查你的睡眠、心率、活动与训练并排计划。"),
  "newfound-labs/agent-command-atlas": ("资源导航", "可搜索的编程智能体命令图鉴：各家工具的命令、参数、MCP、权限与技能对照，含 Muse Code。"),
- "torad-labs/splice": ("桥接与客户端", "让 Claude Code 跑在你的 Muse 等订阅上，还能让不同模型的会话组队干活，非官方。"),
+ "torad-labs/splice": ("桥接与客户端", "让 Claude Code 跑在你的 Muse 等订阅上，还能让不同模型的会话组队干活。非官方逆向封装，有账号与条款风险，只做了解。"),
  "stbenjam/skillsaw": ("运维工具", "技能体检工具：检查智能体技能与上下文质量，帮你把技能库保持锋利。"),
  "arthcc/agente-de-vagas": ("技能", "葡语求职技能：让 Muse 等助手帮你找职位并投递，含提示词与流程。"),
 }
